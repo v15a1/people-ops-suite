@@ -40,7 +40,7 @@ function HomePage({ user: _user }: PageProps) {
             <ServiceTile key={index} {...service} />
           ))}
         </main>
-        {appVersion && (
+        {appVersion && appVersion !== "unknown" && (
           <p
             className="text-center text-xs text-[#9AA0A6]"
             style={{ paddingBottom: "calc(var(--safe-bottom, 0px) + 12px)" }}
